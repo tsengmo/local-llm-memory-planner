@@ -1,0 +1,22 @@
+# Arduino / ESP32
+build/
+*.bin
+*.elf
+*.map
+.cache/
+# Secrets
+secrets.h
+config_secrets.h
+.env
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Models / tooling (weights are large, do not commit)
+*.gguf
+*.safetensors
+models/
+__pycache__/
+*.pyc
+node_modules/
